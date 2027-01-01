@@ -11,7 +11,6 @@ public:
                 if(pd>val)val = pd;
                 if(pd==0)break;
             }
-            if(pd>val)val = pd;
         }
         return val;
     }
