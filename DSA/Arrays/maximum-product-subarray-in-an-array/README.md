@@ -1,4 +1,4 @@
-# [48. Maximum Product Subarray in an Array](https://takeuforward.org/practice/dsa/maximum-product-subarray-in-an-array)
+# [Maximum Product Subarray in an Array](https://takeuforward.org/practice/dsa/maximum-product-subarray-in-an-array?source=commit-45)
 
 ![Difficulty: Unspecified](https://img.shields.io/badge/Difficulty-Unspecified-6b7280?style=for-the-badge)
 

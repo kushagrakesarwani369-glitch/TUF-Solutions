@@ -31,7 +31,7 @@
 | 0013 | [Majority Element-I](./DSA/General/majority-element-i) | [CPP](./DSA/General/majority-element-i/solution.cpp) | ⚪ Unspecified | `General` | `2027-01-01` |
 | 0014 | [Majority Element-II](./DSA/General/majority-element-ii) | [CPP](./DSA/General/majority-element-ii/solution.cpp) | ⚪ Unspecified | `General` | `2027-01-01` |
 | 0015 | [213. Maximum Consecutive Ones](./DSA/General/maximum-consecutive-ones) | [CPP](./DSA/General/maximum-consecutive-ones/solution.cpp) | ⚪ Unspecified | `General` | `2026-10-20` |
-| 0016 | [48. Maximum Product Subarray in an Array](./DSA/Arrays/maximum-product-subarray-in-an-array) | [CPP](./DSA/Arrays/maximum-product-subarray-in-an-array/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-09` |
+| 0016 | [Maximum Product Subarray in an Array](./DSA/Arrays/maximum-product-subarray-in-an-array) | [CPP](./DSA/Arrays/maximum-product-subarray-in-an-array/solution.cpp) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
 | 0017 | [72. Meeting Rooms
 POTD](./DSA/General/meeting-rooms) | [CPP](./DSA/General/meeting-rooms/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-27` |
 | 0018 | [146. Merge two sorted arrays without extra space](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space) | [CPP](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-09` |
